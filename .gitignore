@@ -1,0 +1,78 @@
+################################
+# GLOBAL
+################################
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+################################
+# ENV FILES (SANGAT PENTING)
+################################
+.env
+.env.*
+!.env.example
+
+################################
+# NODE MODULES (BE + FE)
+################################
+node_modules/
+*/node_modules/
+
+################################
+# BUILD / DIST (FE & BE)
+################################
+dist/
+build/
+.out/
+.cache/
+.tmp/
+
+# Vue (Vite)
+fe/dist/
+fe/node_modules/.vite/
+
+################################
+# ADONISJS (BACKEND)
+################################
+be/tmp/
+be/logs/
+be/build/
+
+# optional tergantung versi
+be/.adonisrc.json
+be/.env
+be/.cache
+
+################################
+# UPLOAD / STORAGE (kalau ada)
+################################
+uploads/
+storage/
+tmp/
+
+################################
+# TEST / COVERAGE
+################################
+coverage/
+.nyc_output/
+
+################################
+# EDITOR / IDE
+################################
+.vscode/
+.idea/
+
+################################
+# TYPESCRIPT
+################################
+*.tsbuildinfo
+
+################################
+# OS GENERATED
+################################
+*.swp
+*.swo
